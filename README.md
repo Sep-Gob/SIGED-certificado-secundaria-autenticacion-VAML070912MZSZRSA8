@@ -1,0 +1,2 @@
+# SIGED-certificado-secundaria-autenticacion-VAML070912MZSZRSA8
+VAML070912MZSZRSA8
